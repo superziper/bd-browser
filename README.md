@@ -53,27 +53,27 @@ already reach. What you download, and whether you have the right to, is yours to
 
 ## Features
 
-- **The real uBlock Origin.** Version 1.75.0 of the actual extension, installed into Gecko at
-  startup alongside Gecko's tracking protection. **Pause adblock** turns both off and reloads, for
-  the occasional site that needs it.
-- **Tabs that survive a restart,** each with its own back and forward history.
-- **Media found as you browse.** The download icon counts the video, audio, HLS and DASH on the
-  page and lists it with name, format, size and site.
-- **Video and audio joined into one file.** Most good video on the web is served as two separate
-  streams, so BD downloads both and muxes them.
-- **Extractors that update themselves.** yt-dlp and gallery-dl are fetched at runtime rather than
-  frozen into the APK, so when a site changes its player you are not waiting for a new release.
-- **A real queue.** A limit on how many run at once, an optional speed limit, pause and resume,
-  and a foreground service so a download survives you leaving the app.
-- **Shared links download.** Send a link to BD from another app and it saves without you opening
-  the browser. For sites needing an account, BD keeps its own sign-ins for sharing, separate from
-  your browsing.
-- **Pictures, not just video.** gallery-dl covers what yt-dlp does not, and pulls the original
-  file rather than the resized copy a page displays.
-- **History, bookmarks, dark mode, page translation, find in page, desktop site.** Dark Reader is
-  bundled. History is grouped by day, and **Pause history** stops new pages being recorded.
-- **Site icons that do not leak.** Each icon comes from that site's own `/favicon.ico`, never from
-  a third-party icon service.
+- **It finds the video a page is playing.** The page having no download button does not matter.
+  BD watches what the page loads and counts it on the toolbar, including the streamed kind that
+  has no single file sitting behind it. Tap the icon to see what it found and save any of it.
+- **Ad blocking of the desktop kind.** Most Android browsers cannot run extensions at all. BD runs
+  the genuine uBlock Origin inside the browser engine, so pages come out as clean as they do on a
+  computer. **Pause adblock** turns it off for the occasional site that needs it.
+- **Downloads arrive complete, with sound.** Sites hand out video and audio as two separate
+  streams, so saving one of them gets you a silent picture or a soundtrack. BD takes both and
+  joins them into a single file.
+- **It keeps working when a site changes.** Sites rework their players constantly, and that is
+  what breaks downloading. BD updates the part that does the extracting by itself, so a site
+  fixed this week is fixed for you without a new version of the app.
+- **Send it a link from anywhere.** Share a post to BD from whichever app you found it in and it
+  downloads without you opening the browser. For sites that want an account, BD holds its own
+  sign-in for sharing, kept apart from your ordinary browsing.
+- **Photos and whole galleries, at full size,** rather than the shrunk copy a page puts on screen.
+- **A download manager, not just a save button.** Queue as many as you like, cap how many run at
+  once, limit the speed, pause and resume, and keep downloading after you leave the app.
+- **And it is an ordinary browser.** Tabs that survive a restart with their history intact,
+  bookmarks, history grouped by day, dark mode on any site, page translation, find in page and
+  desktop site.
 
 > **A download that converts at the end has not stalled.** Joining the video and audio happens
 > once both have arrived.
@@ -129,14 +129,6 @@ thing that can leave the device, and only because you send it.
 
 ## FAQ
 
-### Why isn't this on the Play Store?
-
-Because it would not be allowed to stay there. Google Play's Device and Network Abuse policy
-prohibits "apps that access or use a service or API in a manner that violates its terms of
-service", and its Intellectual Property policy lists "streaming apps that allow users to download
-a local copy of copyrighted content without authorization" as a common violation. Both apply to
-developer accounts, not only to apps. So BD is distributed here instead.
-
 ### Why should I trust an APK from a stranger?
 
 - **Every release has a `SHA256SUMS.txt`.** Run `sha256sum -c SHA256SUMS.txt` against your
@@ -181,12 +173,6 @@ No. One version, no ads, nothing held back. See [Support](#support).
 [![Support via Saweria](https://img.shields.io/badge/Saweria-QRIS%20·%20GoPay%20·%20DANA-FFB300?style=for-the-badge)](https://saweria.co/superziper)
 
 </div>
-
-Entirely optional, and it buys nothing: no features, no priority, no promises. Nothing in the app
-changes either way, and I would rather you kept your money than felt obliged.
-
-Bug reports are worth more than money. The thing most likely to break BD is a site changing its
-player, and a report with the error log attached tells me which site and what happened.
 
 ---
 
