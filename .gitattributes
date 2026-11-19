@@ -1,0 +1,7 @@
+# Normalise line endings for text, so the Markdown reads the same everywhere.
+* text=auto
+
+# Screenshots are shipped and displayed verbatim; conversion would corrupt them.
+*.png  binary
+*.jpg  binary
+*.webp binary

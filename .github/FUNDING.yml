@@ -1,0 +1,8 @@
+# Renders the Sponsor button at the top of the repository.
+ko_fi: superziper
+custom: https://saweria.co/superziper
+
+# Uncomment once GitHub Sponsors is enabled on the account. It needs approval
+# and a Stripe payout setup, so it is left off until that is done rather than
+# pointing at a page that does not exist yet.
+# github: superziper
