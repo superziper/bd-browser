@@ -2,12 +2,7 @@
 
 # BD
 
-### An Android browser that downloads what it finds
-
-<img src="docs/logo.svg" width="96" alt="BD logo">
-
-*Browse and download. A browser built on GeckoView, running the real uBlock Origin
-extension, with a download manager behind the toolbar.*
+### An Android browser with real uBlock Origin and a built-in downloader
 
 [![Release](https://img.shields.io/github/v/release/superziper/bd-browser?color=4CC2FF&label=release&cacheSeconds=3600)](https://github.com/superziper/bd-browser/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/superziper/bd-browser/total?color=4CC2FF&cacheSeconds=3600)](https://github.com/superziper/bd-browser/releases)
@@ -17,30 +12,10 @@ extension, with a download manager behind the toolbar.*
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/superziper)
 [![Saweria](https://img.shields.io/badge/Saweria-QRIS%20·%20GoPay%20·%20DANA-FFB300?logoColor=white)](https://saweria.co/superziper)
 
-**One APK. No store, no account, and nothing to fetch before it works.**
-
-<!-- HERO SCREENSHOT: capture at ~900px wide, then uncomment.
-<img src="docs/images/browse.png" alt="BD browsing with uBlock Origin active" width="900">
--->
-
-**[SCREENSHOT PLACEHOLDER: hero image, not captured yet]**
+**BD** is an **Android browser** with the genuine uBlock Origin blocking ads, and a download
+manager that saves the video, audio and streams it finds on the page you are on.
 
 </div>
-
----
-
-**BD** is an Android browser built on **GeckoView**, the same engine Firefox runs on. The ad
-blocking is done by the genuine [uBlock Origin](https://github.com/gorhill/uBlock) extension
-loaded into Gecko, not a filter list reimplemented in app code, so it behaves the way uBO behaves
-on the desktop.
-
-The other half is a download manager. BD watches the page you are on for video, audio, HLS and
-DASH, counts what it finds on the toolbar, and saves any of it. The extraction is handled by
-[yt-dlp](https://github.com/yt-dlp/yt-dlp) and [gallery-dl](https://github.com/mikf/gallery-dl)
-running inside the app.
-
-It does **not** break paywalls or DRM, and it reaches nothing your own signed-in session cannot
-already reach. What you download, and whether you have the right to, is yours to answer.
 
 ---
 
@@ -80,29 +55,6 @@ already reach. What you download, and whether you have the right to, is yours to
 
 ---
 
-## Install
-
-1. Download the APK from the
-   **[latest release](https://github.com/superziper/bd-browser/releases/latest)**. Pick
-   **`arm64-v8a`** unless you know otherwise: it is right for essentially every phone sold in the
-   last several years. `armeabi-v7a` is for older 32-bit devices, `x86_64` for emulators.
-2. Open the file. Android will ask you to allow installs from whichever app you downloaded with.
-3. Install, open BD, and grant storage access when it asks.
-
-Needs **Android 8.0 or newer**. The APK is roughly 70 to 90 MB, nearly all of it GeckoView, which
-is the cost of running the real uBlock Origin instead of an approximation.
-
-Downloads are written to **`Internal storage/Download/BD`**, or an SD card if you choose one in
-Settings. Two settings are worth a look on a new install: **Background & battery**, because
-Android ends downloads early for apps it has restricted, and **Default browser**, if you want BD
-to take links from other apps.
-
-> **Play Protect may warn you.** Android shows that for any app it has not seen on the Play Store,
-> which includes this one. Install anyway, or check the file first against the `SHA256SUMS.txt` in
-> the release.
-
----
-
 ## Privacy
 
 BD has no analytics and no crash reporting. Nothing about your browsing is collected, and nothing
@@ -127,52 +79,47 @@ thing that can leave the device, and only because you send it.
 
 ---
 
-## FAQ
+## Requirements
 
-### Why should I trust an APK from a stranger?
-
-- **Every release has a `SHA256SUMS.txt`.** Run `sha256sum -c SHA256SUMS.txt` against your
-  download. If it matches, you have the build published here and not a repackaged copy from a
-  mirror. Downloader apps are among the most repackaged apps on the internet, so this is worth
-  doing.
-- **The signing key never changes.** Android refuses an update signed by a different key, so a
-  fake BD cannot replace a real one.
-- **Everything bundled in the APK is listed** with its licence and source in
-  [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md), and [Privacy ↑](#privacy) lists every host BD
-  contacts.
-
-BD's own source is not published, so you cannot audit it yourself. That is a real limitation and
-the three points above do not fully replace it.
-
-### Why three APKs instead of one?
-
-GeckoView ships native libraries for every CPU architecture, and one APK with all of them is about
-250 MB. One per architecture keeps the download to a third of that.
-
-### Something broke. How do I report it?
-
-Settings has an error log. Export it and attach the text file to a
-[new issue](https://github.com/superziper/bd-browser/issues/new), with the site and roughly when.
-It records what BD was doing at the time, which is usually the difference between a report I can
-act on and a guess.
-
-### Is there a paid version?
-
-No. One version, no ads, nothing held back. See [Support](#support).
+- **Android 8.0 or newer** (API 26)
+- **arm64-v8a**, armeabi-v7a or x86_64
+- Roughly **70 to 90 MB**, nearly all of it the browser engine
 
 ---
 
-<div align="center">
+## FAQ
 
-## Support
+**Which APK do I download?** **`arm64-v8a`** unless you know otherwise. It is right for
+essentially every phone sold in the last several years. `armeabi-v7a` is for older 32-bit
+devices, `x86_64` for emulators.
 
-**BD is free and stays free.** No ads, no telemetry, no paid tier, and nothing held back.
+**Why three APKs instead of one?** GeckoView ships native libraries for every CPU architecture,
+and one APK carrying all of them is about 250 MB. One per architecture keeps the download to a
+third of that.
 
-[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/superziper)
-&nbsp;
-[![Support via Saweria](https://img.shields.io/badge/Saweria-QRIS%20·%20GoPay%20·%20DANA-FFB300?style=for-the-badge)](https://saweria.co/superziper)
+**Android warns me about an unknown source, or Play Protect does.** Expected. Android shows that
+for any app it has not seen on the Play Store, which includes this one. Install anyway, or check
+the file first against the `SHA256SUMS.txt` in the release.
 
-</div>
+**Why should I trust an APK from a stranger?** Every release ships a `SHA256SUMS.txt`, so
+`sha256sum -c SHA256SUMS.txt` tells you whether you have the build published here or a repackaged
+copy from a mirror. The signing key never changes, so a fake BD cannot update over a real one.
+Everything bundled in the APK is listed with its licence and source in
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). BD's own source is not published, so you cannot
+audit it yourself, and those three do not fully replace that.
+
+**Can it download from anywhere?** No. BD does not break paywalls and does not touch DRM. It
+reaches what your own signed-in session reaches, which is what the page in front of you is
+reaching. A site that serves video only to its own player, with no file behind it, stays that way.
+
+**Where do downloads go?** `Internal storage/Download/BD`, or an SD card if you pick one in
+Settings. They are ordinary files, so uninstalling BD leaves them alone.
+
+**Something broke. How do I report it?** Settings has an error log. Export it and attach the text
+file to a [new issue](https://github.com/superziper/bd-browser/issues/new), with the site and
+roughly when. It records what BD was doing at the time.
+
+**Is there a paid version?** No. One version, no ads, nothing held back.
 
 ---
 
@@ -186,15 +133,27 @@ Standing on: [GeckoView](https://mozilla.github.io/geckoview/) by Mozilla,
 Mike Fährmann, [Dark Reader](https://github.com/darkreader/darkreader), and
 [Chaquopy](https://chaquo.com/chaquopy/) by Malcolm Smith.
 
+---
+
+## Support
+
+<div align="center">
+
+[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/superziper)
+&nbsp;
+[![Support via Saweria](https://img.shields.io/badge/Saweria-QRIS%20·%20GoPay%20·%20DANA-FFB300?style=for-the-badge)](https://saweria.co/superziper)
+
+</div>
+
 ## Licence
 
 **BD's own code is not open source.** It is not published, and no licence is granted to it. The
 APK is free to download and use.
 
-The components bundled in the APK are **not** BD's work and keep their own licences and copyright.
-uBlock Origin is GPL-3.0, GeckoView is MPL-2.0, and the rest are MIT, Apache-2.0 or PSF. Each is
-listed with its source in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md), and the same list is
-in the app under **⋮ → Open source licences**.
+The components bundled in the APK are not BD's work and keep their own licences. uBlock Origin is
+GPL-3.0, GeckoView is MPL-2.0, and the rest are MIT, Apache-2.0 or PSF. Each is listed with its
+source in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md), and the same list is in the app under
+**⋮ → Open source licences**.
 
 Not affiliated with or endorsed by Mozilla, or by the uBlock Origin, yt-dlp or gallery-dl
 projects.
