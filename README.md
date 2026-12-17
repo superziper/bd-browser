@@ -72,7 +72,8 @@ thing that can leave the device, and only because you send it.
 
 - **Android 8.0 or newer** (API 26)
 - **arm64-v8a**, armeabi-v7a or x86_64
-- Roughly **220 MB** in storage, nearly all of it the browser engine
+- **220 MB** in storage on most phones, nearly all of it the browser engine
+  (176 MB for `armeabi-v7a`, 240 MB for `x86_64`)
 
 Developed and tested on an **Asus Zenfone 10** (Android 15) and a **Huawei MatePad**
 (Android 10 / HarmonyOS 2.0).
@@ -144,8 +145,7 @@ APK is free to download and use.
 
 The components bundled in the APK are not BD's work and keep their own licences. uBlock Origin is
 GPL-3.0, GeckoView is MPL-2.0, and the rest are MIT, Apache-2.0 or PSF. Each is listed with its
-source in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md), and the same list is in the app under
-**⋮ → Open source licences**.
+source in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 Not affiliated with or endorsed by Mozilla, or by the uBlock Origin, yt-dlp or gallery-dl
 projects.
