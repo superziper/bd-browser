@@ -81,7 +81,7 @@ Includes AndroidX Core, Lifecycle, Activity Compose, Compose UI, Material 3 and
 ## Fetched at runtime, not bundled
 
 The two extractors are **not** in the APK. BD downloads them onto its own Python path the first
-time it needs them, and updates them from the same place afterwards. That is deliberate: both
+time it needs them, and updates them from the same place afterwards. That is deliberate, because both
 break when a site changes its player, often within weeks, so a copy frozen into an APK would be
 out of date before the APK was.
 

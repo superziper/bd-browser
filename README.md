@@ -34,8 +34,10 @@
 - **Send it a link from anywhere.** Share a post to BD from whichever app you found it in and it
   downloads without you opening the browser. For sites that want an account, BD holds its own
   sign-in for sharing, kept apart from your ordinary browsing.
-- **A download manager.** Queue as many as you like, cap how many run at
-  once, limit the speed, pause and resume, and keep downloading after you leave the app.
+- **A download manager, and a fast one.** Every download is split into 8 to 16 parallel
+  connections, picked from how much memory your phone has. Queue as many as you like, cap how
+  many run at once, limit the speed, pause and resume, and keep downloading after you leave the
+  app.
 - **And it is an ordinary browser.** Tabs that survive a restart with their history intact,
   bookmarks, history grouped by day, dark mode on any site, page translation, find in page and
   desktop site.
@@ -47,7 +49,7 @@
 BD has no analytics and no crash reporting. Nothing about your browsing is collected, and nothing
 about you leaves the device.
 
-Besides the sites you visit, BD contacts these and nothing else:
+Besides the sites you visit, BD contacts these and nothing else.
 
 | Host                                  | When                                             | Why                                             |
 | ------------------------------------- | ------------------------------------------------ | ----------------------------------------------- |
@@ -83,13 +85,16 @@ sites that serve video directly.
 
 ## FAQ
 
-**What can it save?** Video, audio and images from the page in front of you. On **Instagram**
-that covers posts, reels, stories and every item in a carousel. On **TikTok** and **X (Twitter)**,
-the videos, the GIFs and the images at their original resolution rather than the resized copy the
-page shows you. On **YouTube**, the video with its sound. On **Telegram Web**, the files in a
-chat. Anywhere else BD falls back to yt-dlp and gallery-dl, which between them cover thousands of
-sites, so ordinary blogs, news articles and galleries work too. For anything behind a login, BD
-uses its own sign-in for sharing, so it reaches what your account reaches.
+**What can it save?** Pretty much anything playing or sitting on the page in front of you.
+Instagram posts, reels, stories and every photo in a carousel. TikTok and X (Twitter) videos, the
+GIFs, and photos at full size instead of the shrunk copy the page hands you. YouTube videos. Files out of a Telegram Web chat. Everywhere else it leans on yt-dlp and gallery-dl, which cover thousands of sites between them, so blogs and news articles and random galleries work fine too. If something needs you logged in, BD keeps its own sign-in for sharing, so it sees what your account sees.
+
+**How is this different from other download managers?** Most of them are a separate app you paste
+links into. BD is the browser, so there is nothing to paste in the first place. The other thing
+is that it does not rot. The bit doing the actual extracting updates itself, so when a site
+changes something you are not stuck waiting for me to push a new version. The ad blocking is a
+real extension too, not a filter list bolted on, which a download-only app simply cannot do. And
+there are no ads anywhere in it, no tiers and nothing locked behind one.
 
 **Which APK do I download?** **`arm64-v8a`** unless you know otherwise. `armeabi-v7a` is for
 older 32-bit devices, `x86_64` for emulators.

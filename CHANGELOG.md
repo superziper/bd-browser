@@ -9,14 +9,14 @@ First public release.
 
 - Browser on GeckoView 155, with uBlock Origin 1.75.0 and Gecko's tracking protection
 - Tabs kept across restarts, with each tab's back and forward history
-- Media detection on the current page: video, audio, HLS, DASH
+- Media detection on the current page, covering video, audio, HLS and DASH
 - Downloads through yt-dlp and gallery-dl, fetched at runtime rather than frozen into the APK
 - Paired video and audio muxed into one file
 - Download queue with a concurrency limit, an optional speed limit, and pause and resume
 - Links shared from other apps download without opening the browser
 - Dark Reader, page translation, find in page, desktop site
 - History in SQLite, bookmarks, and a pause switch for each
-- Settings: homepage, new tab, download location, default browser, app links, background and
+- Settings for homepage, new tab, download location, default browser, app links, background and
   battery, exportable error log
 
 Tested against Instagram, TikTok, YouTube, X (Twitter), Telegram Web (the K version) and ordinary
