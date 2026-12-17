@@ -2,12 +2,10 @@
 
 # BD Browser
 
-### A browser with better ad blocking and a built-in download manager
+### An Android browser that saves the video and photos it finds, with real uBlock Origin
 
 [![Release](https://img.shields.io/github/v/release/superziper/bd-browser?color=4CC2FF&label=release&cacheSeconds=3600)](https://github.com/superziper/bd-browser/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/superziper/bd-browser/total?color=4CC2FF&cacheSeconds=3600)](https://github.com/superziper/bd-browser/releases)
-![Android](https://img.shields.io/badge/Android-8.0%2B-4CC2FF)
-![ABI](https://img.shields.io/badge/arm64%20·%20arm%20·%20x86__64-4CC2FF)
 
 <table>
 <tr>
@@ -84,6 +82,14 @@ sites that serve video directly.
 ---
 
 ## FAQ
+
+**What can it save?** Video, audio and images from the page in front of you. On **Instagram**
+that covers posts, reels, stories and every item in a carousel. On **TikTok** and **X (Twitter)**,
+the videos, the GIFs and the images at their original resolution rather than the resized copy the
+page shows you. On **YouTube**, the video with its sound. On **Telegram Web**, the files in a
+chat. Anywhere else BD falls back to yt-dlp and gallery-dl, which between them cover thousands of
+sites, so ordinary blogs, news articles and galleries work too. For anything behind a login, BD
+uses its own sign-in for sharing, so it reaches what your account reaches.
 
 **Which APK do I download?** **`arm64-v8a`** unless you know otherwise. `armeabi-v7a` is for
 older 32-bit devices, `x86_64` for emulators.
