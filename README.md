@@ -1,28 +1,22 @@
 <div align="center">
 
-# BD
+# BD Browser
 
-### An Android browser with real uBlock Origin and a built-in downloader
+### A browser with better ad blocking and a built-in download manager
 
 [![Release](https://img.shields.io/github/v/release/superziper/bd-browser?color=4CC2FF&label=release&cacheSeconds=3600)](https://github.com/superziper/bd-browser/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/superziper/bd-browser/total?color=4CC2FF&cacheSeconds=3600)](https://github.com/superziper/bd-browser/releases)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-4CC2FF)
 ![ABI](https://img.shields.io/badge/arm64%20·%20arm%20·%20x86__64-4CC2FF)
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/superziper)
-[![Saweria](https://img.shields.io/badge/Saweria-QRIS%20·%20GoPay%20·%20DANA-FFB300?logoColor=white)](https://saweria.co/superziper)
-
-**BD** is an **Android browser** with the genuine uBlock Origin blocking ads, and a download
-manager that saves the video, audio and streams it finds on the page you are on.
+<table>
+<tr>
+<td width="50%"><img src="docs/images/media-found.gif" alt="BD finding the video playing on a page and saving it"><br><sub><b>Finds what the page is playing</b></sub></td>
+<td width="50%"><img src="docs/images/share-to-bd.gif" alt="A link shared to BD from another app, downloading without opening the browser"><br><sub><b>Share a link from any app</b></sub></td>
+</tr>
+</table>
 
 </div>
-
----
-
-## Screenshots
-
-> **Not captured yet.** Planned at three across, roughly 260px each: browsing, tabs, media found,
-> downloads, settings, a shared link.
 
 ---
 
@@ -30,10 +24,9 @@ manager that saves the video, audio and streams it finds on the page you are on.
 
 - **It finds the video a page is playing.** The page having no download button does not matter.
   BD watches what the page loads and counts it on the toolbar, including the streamed kind that
-  has no single file sitting behind it. Tap the icon to see what it found and save any of it.
-- **Ad blocking of the desktop kind.** Most Android browsers cannot run extensions at all. BD runs
-  the genuine uBlock Origin inside the browser engine, so pages come out as clean as they do on a
-  computer. **Pause adblock** turns it off for the occasional site that needs it.
+  has no single file sitting behind it.
+- **Ad blocking of the desktop kind.** BD runs the genuine uBlock Origin inside the browser
+  engine, so pages come out as clean as they do on a computer.
 - **Downloads arrive complete, with sound.** Sites hand out video and audio as two separate
   streams, so saving one of them gets you a silent picture or a soundtrack. BD takes both and
   joins them into a single file.
@@ -43,32 +36,28 @@ manager that saves the video, audio and streams it finds on the page you are on.
 - **Send it a link from anywhere.** Share a post to BD from whichever app you found it in and it
   downloads without you opening the browser. For sites that want an account, BD holds its own
   sign-in for sharing, kept apart from your ordinary browsing.
-- **Photos and whole galleries, at full size,** rather than the shrunk copy a page puts on screen.
-- **A download manager, not just a save button.** Queue as many as you like, cap how many run at
+- **A download manager.** Queue as many as you like, cap how many run at
   once, limit the speed, pause and resume, and keep downloading after you leave the app.
 - **And it is an ordinary browser.** Tabs that survive a restart with their history intact,
   bookmarks, history grouped by day, dark mode on any site, page translation, find in page and
   desktop site.
-
-> **A download that converts at the end has not stalled.** Joining the video and audio happens
-> once both have arrived.
 
 ---
 
 ## Privacy
 
 BD has no analytics and no crash reporting. Nothing about your browsing is collected, and nothing
-leaves the device on its own.
+about you leaves the device.
 
 Besides the sites you visit, BD contacts these and nothing else:
 
-| Host | When | Why |
-|---|---|---|
-| each site's own `/favicon.ico` | per site in history and bookmarks | site icons |
-| `pypi.org` | first download, then when updating | fetches yt-dlp and gallery-dl |
-| `translate.googleapis.com` | only when you translate a page | the translation itself |
-| `google.com` | only if you keep the default homepage and search | homepage and search |
-| `1.1.1.1`, `gstatic.com/generate_204` | when a download stalls | whether your connection or the site is at fault |
+| Host                                  | When                                             | Why                                             |
+| ------------------------------------- | ------------------------------------------------ | ----------------------------------------------- |
+| each site's own `/favicon.ico`        | per site in history and bookmarks                | site icons                                      |
+| `pypi.org`                            | first download, then when updating               | fetches yt-dlp and gallery-dl                   |
+| `translate.googleapis.com`            | only when you translate a page                   | the translation itself                          |
+| `google.com`                          | only if you keep the default homepage and search | homepage and search                             |
+| `1.1.1.1`, `gstatic.com/generate_204` | when a download stalls                           | whether your connection or the site is at fault |
 
 **Translating a page sends that page's text to Google,** because that is what performs the
 translation. Nothing is sent unless you ask for a translation.
@@ -83,43 +72,46 @@ thing that can leave the device, and only because you send it.
 
 - **Android 8.0 or newer** (API 26)
 - **arm64-v8a**, armeabi-v7a or x86_64
-- Roughly **70 to 90 MB**, nearly all of it the browser engine
+- Roughly **220 MB** in storage, nearly all of it the browser engine
+
+Developed and tested on an **Asus Zenfone 10** (Android 15) and a **Huawei MatePad**
+(Android 10 / HarmonyOS 2.0).
+
+Tested against Instagram, TikTok, YouTube, X (Twitter), Telegram Web (the K version) and ordinary
+sites that serve video directly.
 
 ---
 
 ## FAQ
 
-**Which APK do I download?** **`arm64-v8a`** unless you know otherwise. It is right for
-essentially every phone sold in the last several years. `armeabi-v7a` is for older 32-bit
-devices, `x86_64` for emulators.
+**Which APK do I download?** **`arm64-v8a`** unless you know otherwise. `armeabi-v7a` is for
+older 32-bit devices, `x86_64` for emulators.
 
-**Why three APKs instead of one?** GeckoView ships native libraries for every CPU architecture,
-and one APK carrying all of them is about 250 MB. One per architecture keeps the download to a
-third of that.
+**Why three APKs instead of one?** GeckoView ships a complete browser engine compiled for every
+CPU architecture, so an APK carrying all three would be several times the size of one. Each build
+holds only the architecture your phone actually runs.
+
+**Why is it so large?** Because it really does contain a whole browser engine. Gecko's own
+`libxul` is 152 MB of compiled code on its own, and it ships already stripped of debug symbols,
+so there is nothing sitting in there going unused.
 
 **Android warns me about an unknown source, or Play Protect does.** Expected. Android shows that
 for any app it has not seen on the Play Store, which includes this one. Install anyway, or check
 the file first against the `SHA256SUMS.txt` in the release.
 
-**Why should I trust an APK from a stranger?** Every release ships a `SHA256SUMS.txt`, so
-`sha256sum -c SHA256SUMS.txt` tells you whether you have the build published here or a repackaged
-copy from a mirror. The signing key never changes, so a fake BD cannot update over a real one.
-Everything bundled in the APK is listed with its licence and source in
-[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). BD's own source is not published, so you cannot
-audit it yourself, and those three do not fully replace that.
+**Why isn't this app listed on the Play Store?** Because of what the app does, it probably runs
+against the Play Store's rules, so I publish it here instead.
 
-**Can it download from anywhere?** No. BD does not break paywalls and does not touch DRM. It
-reaches what your own signed-in session reaches, which is what the page in front of you is
-reaching. A site that serves video only to its own player, with no file behind it, stays that way.
+**Why should I trust this app?** You shouldn't, and that is the right instinct. There are plenty
+of scam apps out there, adware or worse, that quietly pull personal information off your phone.
+BD Browser does none of that. I built this for myself. I am a digital hoarder who wanted to save media from the internet, and I am publishing it because I want to help other people who want the same thing. Since the source is closed, do not take my word for any of it. Reverse engineer the APK, or watch its traffic. You will see it reach the handful of hosts listed above and nothing else.
 
 **Where do downloads go?** `Internal storage/Download/BD`, or an SD card if you pick one in
-Settings. They are ordinary files, so uninstalling BD leaves them alone.
+Settings.
 
-**Something broke. How do I report it?** Settings has an error log. Export it and attach the text
-file to a [new issue](https://github.com/superziper/bd-browser/issues/new), with the site and
-roughly when. It records what BD was doing at the time.
-
-**Is there a paid version?** No. One version, no ads, nothing held back.
+**Got a feature suggestion or bug report?** Send it to me as a
+[new issue](https://github.com/superziper/bd-browser/issues/new). For a bug report it helps a lot
+if you attach the browser log, though that is entirely optional.
 
 ---
 
